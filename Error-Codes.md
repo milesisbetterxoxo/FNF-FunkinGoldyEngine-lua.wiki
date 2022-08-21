@@ -5,4 +5,4 @@ Welcome to the Error Codes!
 `003`: No internet access, meaning can't check updates and some stuff! It's safe to go.
 `004`: Hscript state fail! It's safe to go after you remove it.
 `005`: Are you trying to leak people's IP? No way for you!
-Probably gonna add more error codes here after I get some issues.
+Probably gonna add more error codes here after I get some issues. (this is a page for the next update LOLOL)
